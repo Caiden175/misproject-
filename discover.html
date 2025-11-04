@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover UMD - Caiden Eischens</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .discover-section {
+            padding: 60px 0;
+            background: #fff;
+        }
+
+        .discover-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .discover-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .discover-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .discover-image {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .discover-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .discover-card:hover .discover-image img {
+            transform: scale(1.05);
+        }
+
+        .discover-content {
+            padding: 25px;
+        }
+
+        .discover-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .discover-content p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .feature-list i {
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(45deg, var(--primary-color), #990033);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .highlight-box h4 {
+            margin: 0 0 10px 0;
+            font-size: 20px;
+        }
+
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            height: 200px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .page-hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/discover/campus/campus-overview.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            margin-bottom: 40px;
+        }
+
+        .page-hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .page-hero p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        @media (min-width: 768px) {
+            .discover-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .discover-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="discover.html" class="active">Discover UMD</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="game.html">Game</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="page-hero">
+            <h1>Discover UMD & Duluth</h1>
+            <p>Experience the perfect blend of academic excellence and natural beauty</p>
+        </section>
+
+        <div class="discover-grid">
+            <!-- Why I Chose Duluth -->
+            <div class="discover-card">
+                <div class="discover-image">
+                    <img src="images/discover/campus/lsbe.jpg" alt="Labovitz School of Business and Economics">
+                </div>
+                <div class="discover-content">
+                    <h3><i class="fas fa-star"></i> Why I Chose UMD</h3>
+                    <p>Choosing UMD was one of the best decisions I've made. The Finance program here offers exceptional opportunities with real-world applications.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Outstanding Finance Program in LSBE</li>
+                        <li><i class="fas fa-check-circle"></i> Perfect Balance of City and Nature</li>
+                        <li><i class="fas fa-check-circle"></i> Strong Industry Connections</li>
+                        <li><i class="fas fa-check-circle"></i> Supportive Academic Community</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <h4>Did You Know?</h4>
+                        <p>UMD's Labovitz School of Business and Economics is AACSB accredited, placing it among the top 5% of business schools worldwide!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Campus Life -->
+            <div class="discover-card">
+                <div class="discover-image">
+                    <img src="images/discover/campus/student-center.jpg" alt="Kirby Student Center">
+                </div>
+                <div class="discover-content">
+                    <h3><i class="fas fa-university"></i> Campus Life</h3>
+                    <p>Life at UMD is vibrant and engaging, with countless opportunities to get involved and make lasting connections.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-users"></i> Active Student Organizations</li>
+                        <li><i class="fas fa-dumbbell"></i> Modern Recreation Facilities</li>
+                        <li><i class="fas fa-utensils"></i> Great Dining Options</li>
+                        <li><i class="fas fa-calendar-alt"></i> Year-round Events</li>
+                    </ul>
+                    <div class="photo-gallery">
+                        <div class="gallery-item">
+                            <img src="images/discover/campus/rec-sports.jpg" alt="Recreation Sports Facility">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/discover/campus/dining-hall.jpg" alt="UMD Dining Hall">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best of Duluth -->
+            <div class="discover-card">
+                <div class="discover-image">
+                    <img src="images/discover/duluth/bridge.jpeg" alt="Duluth Aerial Lift Bridge">
+                </div>
+                <div class="discover-content">
+                    <h3><i class="fas fa-map-marked-alt"></i> Best of Duluth</h3>
+                    <p>Duluth offers an incredible mix of outdoor activities, cultural experiences, and urban amenities.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-mountain"></i> Hiking & Outdoor Recreation</li>
+                        <li><i class="fas fa-snowflake"></i> Winter Sports</li>
+                        <li><i class="fas fa-store"></i> Canal Park Shopping</li>
+                        <li><i class="fas fa-ship"></i> Lake Superior Activities</li>
+                    </ul>
+                    <div class="photo-gallery">
+                        <div class="gallery-item">
+                            <img src="images/discover/duluth/canal-park.jpg" alt="Canal Park Shopping and Entertainment">
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/discover/duluth/lakewalk.jpg" alt="Duluth Lakewalk">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Caiden Eischens. All rights reserved.</p>
+    </footer>
+</body>
+</html>

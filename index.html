@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caiden Eischens - Student Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Menu (same on all pages) -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#discover">Discover UMD</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#career">Career</a></li>
+            <li><a href="#game">Game</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <div class="profile-image">
+                    <img src="images/profile-placeholder.jpg" alt="Caiden Eischens" id="profile-image">
+                </div>
+                <h1 class="hero-name">Caiden Eischens</h1>
+                <p class="hero-subtitle">Finance Student at University of Minnesota Duluth</p>
+                <div class="hero-actions">
+                    <a href="#resume" class="cta-button">View Resume</a>
+                    <a href="#welcome-video" class="cta-button secondary">Watch Intro <i class="fas fa-play-circle"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Welcome Video Section -->
+        <section id="welcome-video" class="welcome-section section">
+            <h2>Welcome to My Portfolio</h2>
+            <div class="video-container">
+                <div class="video-script">
+                    <h3>Video Introduction Script</h3>
+                    <div class="script-content">
+                        <p class="scene">[Opening Scene: Campus view of UMD]</p>
+                        <p class="narration">Hi, I'm Caiden Eischens, and welcome to my portfolio! I'm currently pursuing my Bachelor's in Finance at the University of Minnesota Duluth, with an expected graduation in 2028.</p>
+
+                        <p class="scene">[Cut to scenes of financial analysis work/study]</p>
+                        <p class="narration">My passion lies in financial analysis and investment strategies. At UMD, I'm developing strong analytical skills and learning to make data-driven decisions in the complex world of finance.</p>
+
+                        <p class="scene">[Cut to golf course scene]</p>
+                        <p class="narration">Outside of academics, I'm an avid golfer. The precision and strategic thinking required in golf perfectly align with my analytical approach to finance. Each shot, like each investment decision, requires careful consideration and execution.</p>
+
+                        <p class="scene">[Basketball court scene]</p>
+                        <p class="narration">I also enjoy playing basketball, which has taught me valuable lessons in teamwork and quick decision-making - skills that are essential in the financial world.</p>
+
+                        <p class="scene">[Professional setting]</p>
+                        <p class="narration">Looking ahead, I'm particularly interested in opportunities with Minnesota-based companies like Target Corporation and Best Buy, where I can apply my financial expertise to drive business growth.</p>
+
+                        <p class="scene">[Closing shot]</p>
+                        <p class="narration">Thank you for visiting my portfolio. I invite you to explore more about my academic journey, professional aspirations, and the skills I bring to the table.</p>
+                    </div>
+                </div>
+                <style>
+                    .video-script {
+                        background: #f8f9fa;
+                        padding: 20px;
+                        border-radius: 8px;
+                        margin: 20px 0;
+                    }
+                    .script-content {
+                        margin-top: 15px;
+                    }
+                    .scene {
+                        color: #666;
+                        font-style: italic;
+                        margin-bottom: 5px;
+                    }
+                    .narration {
+                        margin-bottom: 20px;
+                    }
+                </style>
+                <video controls poster="images/video-placeholder.jpg">
+                    <source src="media/welcome.mp4" type="video/mp4">
+                    Your browser doesn't support video playback.
+                </video>
+            </div>
+            <div class="professional-intro">
+                <h3>Professional Introduction</h3>
+                <p>Hello! I'm a passionate Finance student at UMD, focusing on financial analysis and investment strategies. I combine analytical skills with strategic thinking to understand complex financial markets and make data-driven decisions.</p>
+            </div>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section id="hobbies" class="hobby-preview section">
+            <h2>Featured Hobbies</h2>
+            <div class="hobby-grid">
+                <div class="hobby-card">
+                    <div class="hobby-image">
+                        <img src="images/golf photo.jpeg" alt="Golf - A Game of Precision">
+                    </div>
+                    <div class="hobby-content">
+                        <h3>Golf</h3>
+                        <p>Golf has taught me invaluable lessons in precision, patience, and strategic thinking. Each shot requires careful analysis and decision-making - skills that directly translate to problem-solving in software development. The game's emphasis on continuous improvement and self-discipline mirrors my approach to professional growth.</p>
+                        <div class="hobby-skills">
+                            <span class="skill-tag">Strategic Planning</span>
+                            <span class="skill-tag">Focus</span>
+                            <span class="skill-tag">Precision</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-image">
+                        <img src="images/Basketball image.jpeg" alt="Basketball - Team Sports">
+                    </div>
+                    <div class="hobby-content">
+                        <h3>Basketball with Friends</h3>
+                        <p>Playing basketball has developed my teamwork and quick decision-making abilities. Whether coordinating plays or adapting to changing game situations, basketball reinforces collaboration and agile thinking - essential skills in today's fast-paced tech environment. It's also a great way to maintain work-life balance.</p>
+                        <div class="hobby-skills">
+                            <span class="skill-tag">Teamwork</span>
+                            <span class="skill-tag">Adaptability</span>
+                            <span class="skill-tag">Leadership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Discover UMD Section -->
+        <section id="discover" class="discover-preview section">
+            <h2>Discover UMD</h2>
+            <div class="discover-content">
+                <div class="video-container">
+                    <video controls poster="images/umd-video-placeholder.jpg">
+                        <source src="media/umd-preview.mp4" type="video/mp4">
+                        Your browser doesn't support video playback.
+                    </video>
+                </div>
+                <div class="discover-text">
+                    <h3>Why UMD?</h3>
+                    <p>Preview of why I chose UMD and what makes Duluth special. Click below to learn more about my UMD experience.</p>
+                    <a href="discover.html" class="cta-button">Explore UMD</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume-preview section">
+            <h2>Resume</h2>
+            <div class="resume-preview-content">
+                <div class="skills-preview">
+                    <h3>Key Skills</h3>
+                    <div class="skill-bars">
+                        <!-- Skill bars will be styled with CSS -->
+                        <div class="skill-bar" data-level="90">
+                            <span class="skill-name">Web Development</span>
+                            <div class="skill-level"></div>
+                        </div>
+                        <div class="skill-bar" data-level="85">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-level"></div>
+                        </div>
+                    </div>
+                </div>
+                <a href="resume.html" class="cta-button">View Full Resume</a>
+            </div>
+        </section>
+
+        <!-- Career Section -->
+        <section id="career" class="career-preview section">
+            <h2>Career Interests</h2>
+            <div class="company-grid">
+                <div class="company-card">
+                    <h3>Target Corporation</h3>
+                    <p>Interested in Target's innovative approach to retail technology and e-commerce solutions.</p>
+                </div>
+                <div class="company-card">
+                    <h3>Best Buy</h3>
+                    <p>Attracted to Best Buy's digital transformation and customer-centric technology initiatives.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game Section -->
+        <section id="game" class="game-preview section">
+            <h2>Interactive Game</h2>
+            <div class="game-preview-content">
+                <p>Check out our interactive blackjack game showcasing JavaScript skills!</p>
+                <a href="game.html" class="cta-button">Play Game</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (same on all pages) -->
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/nav.js"></script>
+</body>
+</html>

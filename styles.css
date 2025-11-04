@@ -1,0 +1,22 @@
+/* Basic reset */
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+html,body,#bg{height:100%}
+/* Use a light, semi-opaque app panel and dark text for high contrast over the farm */
+body{background:#CFF5D6;color:#0b0f13;overflow:hidden}
+canvas#bg{position:fixed;inset:0;z-index:0}
+.app{position:relative;z-index:5;max-width:980px;margin:32px auto;padding:24px;background:rgba(255,255,255,0.92);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.15);color:#0b0f13}
+h1{text-align:center;margin-bottom:12px;font-weight:800;color:#081018}
+.controls{display:flex;gap:12px;align-items:center;justify-content:center;margin-bottom:16px}
+select,button{padding:10px 14px;border-radius:8px;border:1px solid rgba(11,15,19,0.08);background:#fff;color: #081018;font-weight:700}
+.table{display:flex;gap:20px;justify-content:space-between;padding:12px}
+.hand{flex:1;padding:12px;background:#fff;border-radius:10px;min-height:150px;border:1px solid rgba(11,15,19,0.06)}
+.hand h2{font-size:16px;margin-bottom:8px;font-weight:800}
+.cards{display:flex;gap:8px;min-height:90px}
+.card{width:72px;height:96px;border-radius:8px;background:#fff;color:#111;display:flex;flex-direction:column;justify-content:space-between;padding:8px;box-shadow:0 6px 12px rgba(0,0,0,0.08);font-weight:800}
+.card.small{width:56px;height:76px;font-size:12px}
+.score{margin-top:8px;font-weight:900;color:#081018}
+.actions{display:flex;gap:12px;align-items:center;justify-content:center;margin-top:14px}
+.message{min-width:240px;text-align:center;font-weight:800;color:#081018}
+footer.credits{text-align:center;margin-top:12px;opacity:0.85;color:#081018}
+#playerAvatar{font-size:20px;margin-left:8px}
+@media (max-width:680px){.table{flex-direction:column}.controls{flex-wrap:wrap}}
